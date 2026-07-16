@@ -1,0 +1,14 @@
+# CorrelateX — dependencies
+# Install with:  pip install -r requirements.txt
+# (On some Linux systems you may need: pip install -r requirements.txt --break-system-packages)
+
+pandas>=2.0
+numpy>=1.24
+faker>=20.0
+scikit-learn>=1.3
+streamlit>=1.30
+plotly>=5.18
+
+# Optional — only needed if you enable the "AI narrative summaries" toggle
+# in the dashboard sidebar. Everything else works without it.
+# anthropic>=0.25
